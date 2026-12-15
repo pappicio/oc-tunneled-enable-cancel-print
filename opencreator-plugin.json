@@ -1,0 +1,13 @@
+{
+  "id": "oc-tunneled-enable-cancel-print",
+  "name": "Enable Cancel Print",
+  "version": "1.0.0",
+  "description": "Makes Cancel stop a print during print start (heating, homing, mesh).",
+  "author": "pappicio",
+  "klippy_extras": ["klipper/oc_enable_cancel_print.py"],
+  "klipper_config": "klipper/oc-enable-cancel-print.cfg",
+  "moonraker_components": ["moonraker/oc_enable_cancel_print.py"],
+  "moonraker_config": "moonraker/oc-enable-cancel-print.conf",
+  "scripts": {"install": "install.sh"},
+  "restart": ["klipper", "moonraker"]
+}
