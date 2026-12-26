@@ -1,4 +1,7 @@
 #!/bin/sh
+# Other side (SoC / SBC), mDNS, API Server and Mode Monitor: asks, and installs only what is missing. Never fatal.
+sh "$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)/scripts/oc-peer.sh" sbc "${1:-}" || true
+
 # Removes leftovers of the old manual installer (oc_cancel_now_install.sh), if any.
 L="$OC_KLIPPER_DIR/klippy/extras/oc_cancel_now.py"
 if [ -L "$L" ]; then rm -f "$L" && echo "removed old link $L"; fi
