@@ -3,6 +3,9 @@
 OpenCreator plugin for the Flashforge Creator 5 / 5 Pro: makes **Cancel** stop a
 print while print start is still running (heating, homing, mesh).
 
+> **Disclaimer:** use this plugin at your own risk. The author takes no responsibility for any damage to the printer,
+> to prints, to property or to people caused by using it.
+
 ## Why
 
 Print start is one long G-code command, so a cancel waits until it ends. This
