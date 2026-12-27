@@ -1,4 +1,9 @@
 #!/bin/sh
+if [ -d /usr/data/opencreator ]; then
+    echo "ERROR: this is the printer, and this plugin is for the SBC."
+    echo "On the printer: oc-plugin install https://github.com/pappicio/oc-enable-cancel-print"
+    exit 1
+fi
 # Other side (SoC / SBC), mDNS, API Server and Mode Monitor: asks, and installs only what is missing. Never fatal.
 sh "$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)/scripts/oc-peer.sh" sbc "${1:-}" || true
 

@@ -26,18 +26,13 @@ The stock `opencreator_cancel` component is not modified.
 
 ## Install
 
-- SoC mode: run on the printer. 
+On the SBC:
 
+    oc-plugin install https://github.com/pappicio/oc-tunneled-enable-cancel-print
 
-- Tunneled mode: run on the SBC, which needs 
+It installs only there. For the printer (SoC mode) use [oc-enable-cancel-print](https://github.com/pappicio/oc-enable-cancel-print).
 
-`oc-plugin manager for SBC`: https://github.com/pappicio/oc-plugin-manager-for-SBC-
-
-then install plugin with:
-
-    oc-plugin install https://github.com/pappicio/oc-enable-cancel-print
-
-Remove: `oc-plugin remove oc-enable-cancel-print`
+Remove: `oc-plugin remove oc-tunneled-enable-cancel-print`
 
 Leftovers of the old manual installer (`oc_cancel_now`) are removed at install time.
 
