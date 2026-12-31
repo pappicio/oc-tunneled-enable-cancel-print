@@ -1,7 +1,7 @@
 {
   "id": "oc-tunneled-enable-cancel-print",
   "name": "Enable Cancel Print",
-  "version": "1.0.3",
+  "version": "1.1.0",
   "description": "Makes Cancel stop a print during print start (heating, homing, mesh).",
   "requires": {
     "models": ["Creator5", "Creator5Pro"],
